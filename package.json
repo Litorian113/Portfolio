@@ -27,5 +27,8 @@
 		"fullpage.js": "^4.0.34",
 		"gsap": "^3.12.7",
 		"three": "^0.174.0"
+	},
+	"overrides": {
+		"cookie": "^0.7.0"
 	}
 }
